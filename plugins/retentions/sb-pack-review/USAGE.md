@@ -1,17 +1,17 @@
 # sb-pack-review
 
-Содержит правила и Markdown-очередь для повторной проверки `volatile`-атомов, старых `seed` и просроченных обязательств.
+Rules and a Markdown review queue for rechecking `volatile` atoms, stale `seed` atoms, and overdue commitments.
 
-## Правила
+## Rules
 
-- Повторно проверяйте `volatile`-атомы, когда наступил `recheck`.
-- Показывайте `seed` возрастом не менее 90 дней, которые ещё не промотированы.
-- Держите `commitment.due` видимым в очереди.
-- Не превращайте `seed` в `verified`-протокол автоматически.
+- Recheck `volatile` atoms when their `recheck` date is due.
+- Surface `seed` atoms at least 90 days old that have never been promoted.
+- Keep `commitment.due` visible in the review queue.
+- Never turn a `seed` into a `verified` protocol automatically.
 
-## Файлы
+## Files
 
-- `plugins/retentions/sb-pack-review/` — манифест и правила retention;
-- `surfaces/sb-pack-review/queue.md` — шаблон очереди повторной проверки.
+- `plugins/retentions/sb-pack-review/` — plugin manifest and retention rules;
+- `surfaces/sb-pack-review/queue.md` — review queue template.
 
-Пак декларативный: без исполняемого кода. Шаблоны и правила используются пользователем или агентом; автоматических записей в `memory/` нет.
+This is a declarative pack with no executable code. Users or agents apply the templates and rules; there are no automatic writes to `memory/`.

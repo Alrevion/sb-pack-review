@@ -1,17 +1,17 @@
 # sb-pack-review
 
-Содержит правила и Markdown-очередь для повторной проверки `volatile`-атомов, старых `seed` и просроченных обязательств.
+Rules and a Markdown review queue for rechecking `volatile` atoms, stale `seed` atoms, and overdue commitments.
 
-Пак ничего не удаляет и не переписывает автоматически. Решение об архивировании или повышении класса атома принимает пользователь после проверки.
+This pack does not delete or rewrite atoms automatically. The user approves archiving or class changes after review.
 
-## Что установится
+## What gets installed
 
-- `plugins/retentions/sb-pack-review/` — манифест и правила retention;
-- `surfaces/sb-pack-review/queue.md` — шаблон очереди повторной проверки.
+- `plugins/retentions/sb-pack-review/` — plugin manifest and retention rules;
+- `surfaces/sb-pack-review/queue.md` — review queue template.
 
-## Установка
+## Installation
 
-Из официального реестра SBP:
+From the official SBP registry:
 
 ```bash
 sb install alrevion/sb-pack-review /path/to/vault
@@ -19,31 +19,31 @@ sb check /path/to/vault
 sb doctor /path/to/vault
 ```
 
-Можно установить локальный каталог вместо реестра:
+You can also install a local directory instead of the registry:
 
 ```bash
 sb install /path/to/sb-pack-review /path/to/vault
 ```
 
-Release-архив также поддерживается через `sb install <url-to-tar.gz> /path/to/vault --sha256 <hash>`.
+A release archive is also supported through `sb install <url-to-tar.gz> /path/to/vault --sha256 <hash>`.
 
-## Как пользоваться
+## Usage
 
-1. Откройте `queue.md` или попросите агента составить очередь по правилам пака.
-2. Проверьте атомы с просроченным `recheck`, старые `seed` и просроченные `commitment`.
-3. Архивируйте или меняйте атомы только после ручного подтверждения.
+1. Open `queue.md` or ask an agent to build a queue using the pack rules.
+2. Review atoms with an overdue `recheck`, stale `seed` atoms, and overdue `commitment` atoms.
+3. Archive or modify atoms only after manual confirmation.
 
-Подробные правила и поля шаблонов: `plugins/**/USAGE.md`.
+Detailed rules and template fields: `plugins/**/USAGE.md`.
 
-## Важно
+## Important
 
-- Повторно проверяйте `volatile`-атомы, когда наступил `recheck`.
-- Показывайте `seed` возрастом не менее 90 дней, которые ещё не промотированы.
-- Держите `commitment.due` видимым в очереди.
-- Не превращайте `seed` в `verified`-протокол автоматически.
+- Recheck `volatile` atoms when their `recheck` date is due.
+- Surface `seed` atoms at least 90 days old that have never been promoted.
+- Keep `commitment.due` visible in the review queue.
+- Never turn a `seed` into a `verified` protocol automatically.
 
-## Лицензия
+## License
 
 PolyForm Noncommercial License 1.0.0. Required Notice: Copyright (c) 2026 Alrevion
-(https://alrevion.com). Коммерческая лицензия: `COMMERCIAL-LICENSE.md`
+(https://alrevion.com). Commercial licensing: see `COMMERCIAL-LICENSE.md`
 (`team@alrevion.com`).

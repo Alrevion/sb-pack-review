@@ -1,6 +1,6 @@
 {
   "pack": "sb-pack-review",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "installs": [
     "plugins/retentions/sb-pack-review",
     "surfaces/sb-pack-review"

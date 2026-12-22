@@ -1,0 +1,19 @@
+{
+  "name": "sb-pack-review",
+  "type": "retention",
+  "version": "0.1.0",
+  "core": ">=0.4 <0.5",
+  "description": "Retention rules and recheck queue projections for volatile atoms and stale seeds.",
+  "executes": false,
+  "permissions": {
+    "network": false,
+    "shell": false,
+    "paths": []
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "Alrevion",
+  "failure_policy": "fail-open",
+  "hooks": [
+    "writeback"
+  ]
+}

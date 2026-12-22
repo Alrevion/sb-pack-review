@@ -1,0 +1,19 @@
+{
+  "name": "sb-pack-review",
+  "type": "retention",
+  "version": "0.1.1",
+  "core": ">=0.4 <0.5",
+  "description": "Правила и Markdown-очередь повторной проверки volatile-атомов и старых seed; без автоматического удаления.",
+  "executes": false,
+  "permissions": {
+    "network": false,
+    "shell": false,
+    "paths": []
+  },
+  "license": "PolyForm-Noncommercial-1.0.0",
+  "author": "Alrevion",
+  "failure_policy": "fail-open",
+  "hooks": [
+    "writeback"
+  ]
+}
